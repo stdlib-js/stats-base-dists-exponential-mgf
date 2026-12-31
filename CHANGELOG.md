@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-12-31)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`a4837c4`](https://github.com/stdlib-js/stdlib/commit/a4837c4fbf1d2c41891c03ebb301a48868d4e066) - **refactor:** use `constants/float64/nan` in `stats/base/dists/exponential/mgf` [(#18082)](https://github.com/stdlib-js/stdlib/pull/18082) _(by Devansh Patel)_
 -   [`caf354b`](https://github.com/stdlib-js/stdlib/commit/caf354b736a25a1c78b3df58acfce235aad10b3b) - **test:** migrate `stats/base/dists/exponential/mgf` to ULP-based testing [(#15622)](https://github.com/stdlib-js/stdlib/pull/15622) _(by Yug Bhatia)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
 -   [`f9dbbfa`](https://github.com/stdlib-js/stdlib/commit/f9dbbfaf48e1830f1c9fb685856eac2edba3fac6) - **docs:** fix C examples [(#11138)](https://github.com/stdlib-js/stdlib/pull/11138) _(by anee3, Athan Reines)_
@@ -27,9 +28,10 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Devansh Patel
 -   Philipp Burckhardt
 -   Vishal Gaikwad
 -   Yug Bhatia
